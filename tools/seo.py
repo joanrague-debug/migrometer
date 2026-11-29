@@ -81,7 +81,7 @@ def prep(events):
         isl = (CAN - {"canarias"}) if z == "canarias" else (BAL - {"baleares"})
         if any((not f["_ex"]) and f.get("date") == e.get("date") and f.get("zone") in isl for f in events): e["_ex"] = True
     for e in events:
-        c = cnts(e); e["_p"] = None if e["_ex"] or not c else sum(c) / len(c)
+        c = cnts(e); e["_p"] = None if e["_ex"] or not c else int(sum(c) / len(c) + 0.5)  # media redondeada a personas enteras (como Math.round)
     return events
 
 def main():

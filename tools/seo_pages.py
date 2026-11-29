@@ -148,7 +148,7 @@ def build(docs, evs, off, upd, last, logo_svg):
                 srcs.append(f'<a href="{esc(u)}" rel="nofollow noopener" target="_blank">{nm}</a>' if u.startswith("https://") else nm)
             boats = [r.get("boats") for r in e["_reps"] if isinstance(r.get("boats"), (int, float))]
             btype = e.get("boatType") or ""
-            nb = (sum(boats) / len(boats)) if boats else None
+            nb = int(sum(boats) / len(boats) + 0.5) if boats else None
             PL = {"cayuco": "cayucos", "patera": "pateras", "neumática": "neumáticas", "lancha": "lanchas", "embarcación": "embarcaciones", "otro": "otros"}
             if nb is not None and btype in PL and nb != 1: btype = PL[btype]
             bt = (fmt(nb) + " " if nb is not None and btype not in ("a nado", "valla terrestre") else "") + esc(btype)

@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T08:40:00+01:00",
- "lastSweepDate": "2026-11-28",
+ "updatedAt": "2026-11-29T12:58:00+01:00",
+ "lastSweepDate": "2026-11-29",
  "events": [
   {
    "approx": true,
@@ -670,6 +670,208 @@
    ],
    "sm": true,
    "time": "11:35",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-11-29T12:55:00+01:00",
+   "date": "2026-11-28",
+   "id": "ev-20261128-el-hierro",
+   "notes": "Cayuco localizado por la Guardia Civil a unas 12 millas de La Restinga y escoltado por la Salvamar Diphda; desembarco hacia las 22:15 del sábado. Ocho días de travesía desde Sekunda (Gambia). Seis personas atendidas (entre ellas una embarazada de cinco meses, asintomática); ninguna trasladada al hospital. Discrepancia en el perfil: EFE (Atlántico Hoy, Telecinco) da 88 hombres, 26 mujeres y 17 menores (12 niños y 5 niñas); RTVC, La Provincia y Europa Press dan 25 mujeres y 25 menores. RTVE informó de una jornada «de tregua» sin llegadas a El Hierro durante el día 28 hasta este cayuco nocturno.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 131,
+     "source": "RTVC",
+     "stats": {
+      "minors": 25,
+      "nationalities": [
+       {
+        "count": 131,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 25
+     },
+     "url": "https://rtvc.es/un-fallecido-entre-218-migrantes-rescatados-en-el-hierro-29-noviembre-2026/"
+    },
+    {
+     "boats": 1,
+     "count": 131,
+     "source": "La Provincia (EFE)",
+     "stats": {
+      "minors": 25,
+      "nationalities": [
+       {
+        "count": 131,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 25
+     },
+     "url": "https://www.laprovincia.es/canarias/2026/11/29/hierro-recibe-cayucos-131-migrantes-136976492.amp.html"
+    },
+    {
+     "boats": 1,
+     "count": 131,
+     "source": "Andalucía Información (Europa Press)",
+     "stats": {
+      "minors": 25,
+      "nationalities": [
+       {
+        "count": 131,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 25
+     },
+     "url": "https://www.andaluciainformacion.es/espana/rescatados-dos-cayucos-mas-131-personas-migrantes-bordo-aguas-proximas-hierro/202611291031533551904.html"
+    },
+    {
+     "boats": 1,
+     "count": 131,
+     "note": "Ocho días desde Sekunda (Gambia); seis atendidos, ninguno hospitalizado",
+     "source": "Atlántico Hoy (EFE)",
+     "stats": {
+      "men": 88,
+      "minors": 17,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       }
+      ],
+      "pregnant": 1,
+      "women": 26
+     },
+     "url": "https://www.atlanticohoy.com/sociedad/rescatan-a-219-migrantes-en-dos-cayucos-en-el-hierro-uno-de-ellos-con-una-persona-fallecida_1570800_102.html"
+    },
+    {
+     "boats": 1,
+     "count": 131,
+     "note": "Menores: 12 niños y 5 niñas",
+     "source": "Informativos Telecinco (EFE)",
+     "stats": {
+      "men": 88,
+      "minors": 17,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       }
+      ],
+      "pregnant": 1,
+      "women": 26
+     },
+     "url": "https://www.telecinco.es/noticias/sociedad/20261129/rescatan-dos-cayucos-doscientos-migrantes-hierro-canarias-uno-fallecido_18_020843299.html"
+    }
+   ],
+   "sm": true,
+   "time": "22:15",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-11-29T12:55:00+01:00",
+   "date": "2026-11-29",
+   "id": "ev-20261129-el-hierro",
+   "notes": "Cayuco localizado por la Guardia Civil a unas 13 millas de El Hierro; auxiliado por la Salvamar Acrux. Desembarco en La Restinga a las 08:00 del domingo. Siete días de navegación desde Mbour (Senegal). A bordo, además de los supervivientes, un hombre fallecido. Una joven trasladada al hospital de campaña de la UME. EFE (Atlántico Hoy) cifra el cayuco en 88 personas incluido el fallecido; con vida: 68 hombres, 9 mujeres y 10 menores = 87, cifra que coincide con RTVC y La Provincia. Totales de la jornada citados por los medios: 218 (RTVC, La Provincia) o 219 con el fallecido (EFE).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 87,
+     "source": "RTVC",
+     "stats": {
+      "deaths": 1,
+      "men": 68,
+      "minors": 10,
+      "women": 9
+     },
+     "url": "https://rtvc.es/un-fallecido-entre-218-migrantes-rescatados-en-el-hierro-29-noviembre-2026/"
+    },
+    {
+     "boats": 1,
+     "count": 87,
+     "source": "La Provincia (EFE)",
+     "stats": {
+      "deaths": 1,
+      "men": 68,
+      "minors": 10,
+      "women": 9
+     },
+     "url": "https://www.laprovincia.es/canarias/2026/11/29/hierro-recibe-cayucos-131-migrantes-136976492.amp.html"
+    },
+    {
+     "boats": 1,
+     "count": 87,
+     "note": "El artículo da 88 personas incluido el fallecido; supervivientes: 68 hombres, 9 mujeres y 10 menores",
+     "source": "Atlántico Hoy (EFE)",
+     "stats": {
+      "deaths": 1,
+      "men": 68,
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       }
+      ],
+      "women": 9
+     },
+     "url": "https://www.atlanticohoy.com/sociedad/rescatan-a-219-migrantes-en-dos-cayucos-en-el-hierro-uno-de-ellos-con-una-persona-fallecida_1570800_102.html"
+    },
+    {
+     "boats": 1,
+     "count": 87,
+     "note": "Fallecido varón; 219 en total con el cayuco del sábado",
+     "source": "Informativos Telecinco (EFE)",
+     "stats": {
+      "deaths": 1,
+      "men": 68,
+      "minors": 10,
+      "women": 9
+     },
+     "url": "https://www.telecinco.es/noticias/sociedad/20261129/rescatan-dos-cayucos-doscientos-migrantes-hierro-canarias-uno-fallecido_18_020843299.html"
+    }
+   ],
+   "sm": true,
+   "time": "08:00",
    "zone": "el-hierro"
   }
  ],
