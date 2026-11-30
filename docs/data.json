@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T12:58:00+01:00",
- "lastSweepDate": "2026-11-29",
+ "updatedAt": "2026-11-30T09:58:31+01:00",
+ "lastSweepDate": "2026-11-30",
  "events": [
   {
    "approx": true,
@@ -796,10 +796,158 @@
       "women": 26
      },
      "url": "https://www.telecinco.es/noticias/sociedad/20261129/rescatan-dos-cayucos-doscientos-migrantes-hierro-canarias-uno-fallecido_18_020843299.html"
+    },
+    {
+     "boats": 1,
+     "count": 131,
+     "note": "RTVE sitúa la llegada «durante la madrugada»; menores: 12 niños y 5 niñas; embarazada de cinco meses",
+     "source": "RTVE (EFE)",
+     "stats": {
+      "men": 88,
+      "minors": 17,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       }
+      ],
+      "pregnant": 1,
+      "women": 26
+     },
+     "url": "https://www.rtve.es/noticias/20261129/muerto-entre-mas-200-inmigrantes-rescatados-cayucos-rumbo-a-isla-canaria-hierro/17335950.shtml"
+    },
+    {
+     "boats": 1,
+     "count": 131,
+     "note": "Desembarco a las 22:15; escoltado por la Salvamar Diphda",
+     "source": "Canal Sur",
+     "stats": {
+      "minors": 25,
+      "nationalities": [
+       {
+        "count": 131,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 25
+     },
+     "url": "https://www.canalsur.es/noticias/espana/fallecido-migrantes-bordo-cayucos-llegados_1_1457216.html"
     }
    ],
    "sm": true,
    "time": "22:15",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-11-30T09:57:20+01:00",
+   "date": "2026-11-29",
+   "id": "ev-20261129-el-hierro-2",
+   "notes": "Segundo cayuco del domingo en La Restinga. La Guardia Civil lo localizó hacia las 14:35 a unos 24 km (12 millas) del puerto; el Helimer 204 confirmó la posición y la Salvamar Navia lo acompañó hasta el muelle, adonde llegó hacia las 16:40 (Gaceta del Meridiano). Seis días de travesía desde Saint Louis (Senegal). Personas de Senegal y Mauritania; 4 mujeres y 2 menores. Una persona trasladada al hospital (Hospital Insular Nuestra Señora de los Reyes según Gaceta del Meridiano). RTVE cifra el domingo en 261 personas rescatadas en tres cayucos (131+88+42, incluyendo el de 131 que otros medios sitúan el sábado a las 22:15 y el fallecido); Gaceta del Meridiano habla de 130 personas en 2 cayucos el día 29 (88+42).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 42,
+     "note": "Una persona trasladada al hospital por la UME",
+     "source": "RTVE (EFE)",
+     "stats": {
+      "minors": 2,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Mauritania"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://www.rtve.es/noticias/20261129/muerto-entre-mas-200-inmigrantes-rescatados-cayucos-rumbo-a-isla-canaria-hierro/17335950.shtml"
+    },
+    {
+     "boats": 1,
+     "count": 42,
+     "note": "Seis días de navegación desde Senegal; localizado a las 14:35",
+     "source": "elDiario.es (EFE)",
+     "stats": {
+      "minors": 2,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Mauritania"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://www.eldiario.es/canariasahora/migraciones/segundo-cayuco-llega-domingo-hierro-42-personas-bordo_1_13703189.html"
+    },
+    {
+     "boats": 1,
+     "count": 42,
+     "note": "Localizado a unos 24 km de La Restinga; uno trasladado al hospital",
+     "source": "Atlántico Hoy",
+     "stats": {
+      "minors": 2,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Mauritania"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://www.atlanticohoy.com/sociedad/llega-otro-cayuco-a-el-hierro-con-42-migrantes-y-uno-de-ellos-es-trasladado-al-hospital_1570817_102.html"
+    },
+    {
+     "boats": 1,
+     "count": 42,
+     "note": "Llegada hacia las 16:40; seis días desde Saint Louis (Senegal); uno trasladado al Hospital Insular",
+     "source": "Gaceta del Meridiano",
+     "stats": {
+      "minors": 2,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Mauritania"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://gacetadelmeridiano.com/salvamento-maritimo-rescata-un-cayuco-con-42-inmigrantes-a-bordo-en-aguas-proximas-a-el-hierro/"
+    }
+   ],
+   "sm": true,
+   "time": "16:40",
    "zone": "el-hierro"
   },
   {
@@ -868,11 +1016,98 @@
       "women": 9
      },
      "url": "https://www.telecinco.es/noticias/sociedad/20261129/rescatan-dos-cayucos-doscientos-migrantes-hierro-canarias-uno-fallecido_18_020843299.html"
+    },
+    {
+     "boats": 1,
+     "count": 87,
+     "note": "RTVE habla de 88 personas: 68 hombres, 9 mujeres y 10 menores «además de la persona fallecida»; un joven trasladado al hospital de campaña de la UME",
+     "source": "RTVE (EFE)",
+     "stats": {
+      "deaths": 1,
+      "men": 68,
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       }
+      ],
+      "women": 9
+     },
+     "url": "https://www.rtve.es/noticias/20261129/muerto-entre-mas-200-inmigrantes-rescatados-cayucos-rumbo-a-isla-canaria-hierro/17335950.shtml"
+    },
+    {
+     "boats": 1,
+     "count": 87,
+     "note": "Desembarco a las 08:00; Salvamar Acrux",
+     "source": "Canal Sur",
+     "stats": {
+      "deaths": 1,
+      "men": 68,
+      "minors": 10,
+      "women": 9
+     },
+     "url": "https://www.canalsur.es/noticias/espana/fallecido-migrantes-bordo-cayucos-llegados_1_1457216.html"
     }
    ],
    "sm": true,
    "time": "08:00",
    "zone": "el-hierro"
+  },
+  {
+   "boatType": "neumática",
+   "createdAt": "2026-11-30T09:57:20+01:00",
+   "date": "2026-11-29",
+   "id": "ev-20261129-lanzarote",
+   "notes": "Neumática (zódiac) localizada por la patrullera Canal Bocayna de la Guardia Civil a unas 9 millas (17 km) al nordeste de Lanzarote; la Salvamar Al Nair la remolcó al puerto de Arrecife el domingo por la noche. Datos definitivos de Seguridad y Emergencias: 40 varones de origen magrebí, seis de ellos menores no acompañados; sin mujeres, fallecidos, desaparecidos ni evacuaciones. Cifras preliminares no contabilizadas: la primera versión de EFE dio 50 (El Mundo https://www.elmundo.es/espana/2026/11/30/6b0caed3e9cf4a8d3a8b456e.html ; Infobae https://www.infobae.com/espana/agencias/2026/11/29/salvamento-rescata-a-50-inmigrantes-magrebies-en-una-patera-en-lanzarote/), corregida después por la propia EFE a 40; La Voz de Lanzarote habló de «cincuenta» durante la búsqueda y Crónicas de Lanzarote de 47 («por el momento»); Europa Press da «unos 40» y sitúa la intercepción por la tarde.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 40,
+     "note": "40 varones, seis de ellos menores de edad",
+     "source": "Diario de Lanzarote (EFE)",
+     "stats": {
+      "minors": 6,
+      "nationalities": [
+       {
+        "count": 40,
+        "country": "Magreb (sin precisar)"
+       }
+      ],
+      "women": 0
+     },
+     "url": "https://diariodelanzarote.com/noticia/salvamento-rescata-40-inmigrantes-magreb%C3%ADes-en-una-patera-en-lanzarote"
+    },
+    {
+     "boats": 1,
+     "count": 40,
+     "note": "Datos definitivos: 40 hombres, entre ellos seis menores no acompañados; el titular mantiene la cifra preliminar de 50",
+     "source": "Biosferadigital (EFE)",
+     "stats": {
+      "minors": 6,
+      "women": 0
+     },
+     "url": "https://www.biosferadigital.com/sucesos/salvamento-rescata-50-inmigrantes-magrebies-patera-lanzarote/20261130074522166614.html"
+    },
+    {
+     "boats": 1,
+     "count": 40,
+     "note": "Todos hombres; seis menores no acompañados; sin fallecidos ni evacuaciones",
+     "source": "Lancelot Digital",
+     "stats": {
+      "minors": 6,
+      "women": 0
+     },
+     "url": "https://www.lancelotdigital.com/sucesos/cuarenta-migrantes-llegan-a-lanzarote-en-una-neumatica"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "lanzarote"
   }
  ],
  "official": [
