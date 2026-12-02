@@ -1,20 +1,26 @@
 {
- "updatedAt": "2026-11-30T09:58:31+01:00",
- "lastSweepDate": "2026-11-30",
+ "updatedAt": "2026-12-02T22:18:33+01:00",
+ "lastSweepDate": "2026-12-02",
  "events": [
   {
    "approx": true,
    "boatType": "a nado",
    "createdAt": "2026-11-26T07:45:00+01:00",
    "date": "2026-07-30",
-   "editorial": "Se cuenta con la cifra aproximada del Gobierno (50.000) por decisión editorial del 26/11/2026; marcada como aproximada.",
+   "editorial": "Se cuenta con la estimación de El Faro de Ceuta («más de 93.000») por decisión editorial del 02/12/2026, que sustituye a la del 26/11/2026 (cifra aproximada del Gobierno, 50.000); marcada como aproximada.",
    "id": "ev-20260730-ceuta",
-   "notes": "Entrada masiva desde Marruecos los días 30 y 31 de julio, a nado y a pie por el espigón de El Tarajal. Cifra estimada, no exacta: 50.000 según el Gobierno (RTVC/EFE: «aproximadamente 50.000»); el Ejecutivo ceutí la elevó a 60.000 y el Gobierno, después, a «hasta 80.000». Más de 48.000 regresaron a Marruecos el 31/07 por sus propios medios; Interior estimó después que permanecían en la ciudad unas 2.500 y luego 5.000. Fallecidos: 83 cuerpos recuperados en aguas de Ceuta hasta el 9/08 (todos hombres salvo una mujer); ONG marroquíes cifran 141-145 víctimas a ambos lados de la frontera. El informe quincenal de Interior no refleja esta entrada (Ceuta terrestre: 4.078 en todo el año a 15/11).",
+   "notes": "Entrada masiva desde Marruecos los días 30 y 31 de julio, a nado y a pie por el espigón de El Tarajal. Cifra estimada, no exacta. El Faro de Ceuta (02/12/2026) la sitúa por encima de las 93.000 personas: suma los 88.146 regresados a Marruecos que estima Interior (nota del informe quincenal a 30/11: «al menos 88.146 personas» accedieron el 30 y 31 de julio y ya han regresado) y los 4.978 adultos que siguen en recursos de acogida según el Gobierno (01/12). Estimaciones anteriores: 50.000 según el Gobierno (RTVC/EFE: «aproximadamente 50.000»); el Ejecutivo ceutí la elevó a 60.000 y el Gobierno, después, a «hasta 80.000». Fallecidos: 83 cuerpos recuperados en aguas de Ceuta hasta el 9/08 (todos hombres salvo una mujer); ONG marroquíes cifran 141-145 víctimas a ambos lados de la frontera. El informe quincenal de Interior no incluye esta entrada en su cifra de Ceuta terrestre (4.078 en todo el año a 30/11).",
    "reports": [
     {
      "boats": null,
-     "count": 50000,
-     "note": "Cifra del Gobierno; el Ejecutivo ceutí la eleva a 60.000. Más de 48.000 regresaron a Marruecos el 31/07",
+     "count": 93000,
+     "note": "«Más de 93.000»: 88.146 regresados a Marruecos (Interior) + 4.978 adultos en recursos de acogida (Gobierno, 01/12). El propio medio advierte que es una estimación, no un recuento cerrado",
+     "source": "El Faro de Ceuta",
+     "url": "https://elfarodeceuta.es/actualidad/frontera-inmigracion/inmigrantes-entradas-ceuta-invasion-julio-balance-interior-noviembre-2026/"
+    },
+    {
+     "boats": null,
+     "note": "Cifra del Gobierno, aproximadamente 50.000 (no contabilizada desde la decisión editorial del 02/12/2026); el Ejecutivo ceutí la eleva a 60.000. Más de 48.000 regresaron a Marruecos el 31/07",
      "source": "RTVE",
      "url": "https://www.rtve.es/noticias/20260731/crisis-inmigrantes-ceuta-hoy-ultima-hora-resumen/17175111.shtml"
     },
@@ -1059,6 +1065,110 @@
    "zone": "el-hierro"
   },
   {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-29",
+   "id": "ev-20261129-formentera",
+   "notes": "Jornada del domingo en Formentera (Delegación del Gobierno): 15 personas a las 17:20 en una patera interceptada a cinco millas al sur (Guardia Civil y Salvamento Marítimo); 15 a las 17:30 en línea de costa en es Caló des Ram; 15 rescatadas a las 20:49 a dos millas al sur (Unidad de Sección Fiscal y de Fronteras del puerto de Eivissa y Salvamento Marítimo). Origen magrebí. Total 45 en 3 pateras.",
+   "reports": [
+    {
+     "boats": 3,
+     "count": 45,
+     "source": "Diario Siglo XXI (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 45,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261130105929/llegan-73-migrantes-baleares-bordo-seis-pateras-ultimas-horas"
+    },
+    {
+     "boats": 3,
+     "count": 45,
+     "source": "Mallorcadiario.com (EFE)",
+     "url": "https://www.mallorcadiario.com/pateras-baleares-29-30-noviembre-2026"
+    },
+    {
+     "boats": 3,
+     "count": 45,
+     "source": "Periódico de Ibiza y Formentera",
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    },
+    {
+     "boats": 3,
+     "count": 45,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 45,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/nueva-patera-eleva-118-migrantes-interceptados-baleares-ultimas-horas/202612011042252572070.html"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-29",
+   "id": "ev-20261129-ibiza",
+   "notes": "Cuatro personas de origen magrebí interceptadas en tierra, en dependencias de la Guardia Civil en el municipio de Sant Josep (Ibiza). Las noticias no detallan la embarcación.",
+   "reports": [
+    {
+     "boats": null,
+     "count": 4,
+     "source": "Diario Siglo XXI (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 4,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261130105929/llegan-73-migrantes-baleares-bordo-seis-pateras-ultimas-horas"
+    },
+    {
+     "boats": null,
+     "count": 4,
+     "source": "Mallorcadiario.com (EFE)",
+     "url": "https://www.mallorcadiario.com/pateras-baleares-29-30-noviembre-2026"
+    },
+    {
+     "boats": null,
+     "count": 4,
+     "source": "Periódico de Ibiza y Formentera",
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    },
+    {
+     "boats": null,
+     "count": 4,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 4,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/nueva-patera-eleva-118-migrantes-interceptados-baleares-ultimas-horas/202612011042252572070.html"
+    }
+   ],
+   "sm": null,
+   "time": "17:40",
+   "zone": "ibiza"
+  },
+  {
    "boatType": "neumática",
    "createdAt": "2026-11-30T09:57:20+01:00",
    "date": "2026-11-29",
@@ -1108,6 +1218,725 @@
    "sm": true,
    "time": "",
    "zone": "lanzarote"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-cabrera",
+   "notes": "Ocho personas de origen magrebí localizadas en línea de costa en la isla de Cabrera (Servicio Marítimo de la Guardia Civil, Salvamento Marítimo y Unidad de Sección Fiscal y de Fronteras del puerto de Palma).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 8,
+     "source": "Diario Siglo XXI (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 8,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261130105929/llegan-73-migrantes-baleares-bordo-seis-pateras-ultimas-horas"
+    },
+    {
+     "boats": 1,
+     "count": 8,
+     "source": "Mallorcadiario.com (EFE)",
+     "url": "https://www.mallorcadiario.com/pateras-baleares-29-30-noviembre-2026"
+    },
+    {
+     "boats": 1,
+     "count": 8,
+     "source": "Periódico de Ibiza y Formentera",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 8,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    },
+    {
+     "boats": 1,
+     "count": 8,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 8,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/nueva-patera-eleva-118-migrantes-interceptados-baleares-ultimas-horas/202612011042252572070.html"
+    }
+   ],
+   "sm": true,
+   "time": "01:13",
+   "zone": "cabrera"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-el-hierro-2",
+   "notes": "Segundo cayuco del lunes: localizado por el helicóptero Helimer 204 a unas 35-36 millas al sur de La Restinga y acompañado por la patrullera Río Guadiato de la Guardia Civil (apoyo final de la Salvamar Diphda). Desembarco hacia las 18:00 (Europa Press). Todos desembarcaron por su propio pie (RTVE).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 57,
+     "source": "Atlántico Hoy",
+     "url": "https://www.atlanticohoy.com/sociedad/desembarcan-143-migrantes-en-el-hierro-en-dos-cayucos-y-salvamento-auxilia-a-una-tercera-embarcacion_1570890_102_amp.html"
+    },
+    {
+     "boats": 1,
+     "count": 57,
+     "source": "Cadena SER (EFE)",
+     "url": "https://cadenaser.com/nacional/2026/11/30/dos-cayucos-con-143-migrantes-llegan-a-el-hierro-mientras-asisten-a-una-tercera-embarcacion-cadena-ser/"
+    },
+    {
+     "boats": 1,
+     "count": 57,
+     "source": "El Hierro Hoy",
+     "url": "https://elhierrohoy.es/el-hierro-recibio-lunes-208-migrantes-tres-cayucos-1-dic/"
+    },
+    {
+     "boats": 1,
+     "count": 57,
+     "note": "Datos de Salvamento Marítimo; llegada a las 18:00",
+     "source": "Diario de Avisos (Europa Press)",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/el-hierro-llegada-cuatro-cayucos-328-migrantes/"
+    },
+    {
+     "boats": 1,
+     "count": 57,
+     "source": "RTVE",
+     "stats": {
+      "minors": 2,
+      "women": 6
+     },
+     "url": "https://www.rtve.es/noticias/20261130/llega-hierro-cayuco-80-personas-noviembre-record/17337910.shtml"
+    }
+   ],
+   "sm": true,
+   "time": "18:00",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-el-hierro-3",
+   "notes": "Tercer cayuco del lunes: localizado por el Helimer 204 a unos 46 km (25 millas) al sur de El Hierro; acompañado por la Río Guadiato y, en el tramo final, por la Salvamar Acrux. Desembarco a las 20:38 (comunicado de Salvamento Marítimo). Origen subsahariano. Discrepancia en el perfil: Salvamento Marítimo (Europa Press, EFE-laSexta, RTVC) y El Hierro Hoy dan 8 mujeres y 10 menores; RTVE da 10 mujeres y 8 menores y sitúa la llegada hacia las 22:00. Total del lunes en El Hierro: 208 personas en tres cayucos (El Hierro Hoy, EFE).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 65,
+     "source": "Diario de Avisos (Europa Press)",
+     "stats": {
+      "men": 47,
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": 65,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 8
+     },
+     "url": "https://diariodeavisos.elespanol.com/2026/12/el-hierro-llegada-cuatro-cayucos-328-migrantes/"
+    },
+    {
+     "boats": 1,
+     "count": 65,
+     "source": "laSexta (EFE)",
+     "stats": {
+      "men": 47,
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": 65,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 8
+     },
+     "url": "https://www.lasexta.com/noticias/sociedad/llegada-dos-cayucos-182-ocupantes-eleva-presion-migratoria-hierro_202612016b0e8cbbf6da642efeff3eee.html"
+    },
+    {
+     "boats": 1,
+     "count": 65,
+     "source": "RTVC",
+     "stats": {
+      "men": 47,
+      "minors": 10,
+      "women": 8
+     },
+     "url": "https://rtvc.es/migracion-canarias-1-diciembre-2026/"
+    },
+    {
+     "boats": 1,
+     "count": 65,
+     "source": "El Hierro Hoy",
+     "stats": {
+      "minors": 10,
+      "women": 8
+     },
+     "url": "https://elhierrohoy.es/el-hierro-recibio-lunes-208-migrantes-tres-cayucos-1-dic/"
+    },
+    {
+     "boats": 1,
+     "count": 65,
+     "note": "RTVE sitúa la llegada hacia las 22:00",
+     "source": "RTVE",
+     "stats": {
+      "minors": 8,
+      "women": 10
+     },
+     "url": "https://www.rtve.es/noticias/20261130/llega-hierro-cayuco-80-personas-noviembre-record/17337910.shtml"
+    }
+   ],
+   "sm": true,
+   "time": "20:38",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-el-hierro",
+   "notes": "Primer cayuco del lunes: detectado por el SIVE a unas 12 millas al sur de El Hierro y acompañado por la Salvamar Diphda hasta La Restinga. Una semana de travesía desde Mbour (Senegal). Una persona trasladada al hospital y otra atendida por hipotermia severa. Discrepancia: EFE (Cadena SER), Atlántico Hoy y El Hierro Hoy dan 86 personas (8 mujeres y 2 menores); Europa Press (Diario de Avisos, datos de Salvamento Marítimo) y RTVE dan 89. Hora: 17:00 según Europa Press; RTVE habla de las 16:20 hora canaria.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 86,
+     "note": "Salida de Mbour (Senegal) hace una semana; 1 trasladado al hospital y 1 atendido por hipotermia severa",
+     "source": "Atlántico Hoy",
+     "stats": {
+      "minors": 2,
+      "women": 8
+     },
+     "url": "https://www.atlanticohoy.com/sociedad/desembarcan-143-migrantes-en-el-hierro-en-dos-cayucos-y-salvamento-auxilia-a-una-tercera-embarcacion_1570890_102_amp.html"
+    },
+    {
+     "boats": 1,
+     "count": 86,
+     "source": "Cadena SER (EFE)",
+     "stats": {
+      "minors": 2,
+      "women": 8
+     },
+     "url": "https://cadenaser.com/nacional/2026/11/30/dos-cayucos-con-143-migrantes-llegan-a-el-hierro-mientras-asisten-a-una-tercera-embarcacion-cadena-ser/"
+    },
+    {
+     "boats": 1,
+     "count": 86,
+     "source": "El Hierro Hoy",
+     "url": "https://elhierrohoy.es/el-hierro-recibio-lunes-208-migrantes-tres-cayucos-1-dic/"
+    },
+    {
+     "boats": 1,
+     "count": 89,
+     "note": "Datos de Salvamento Marítimo; desembarco sobre las 17:00",
+     "source": "Diario de Avisos (Europa Press)",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/el-hierro-llegada-cuatro-cayucos-328-migrantes/"
+    },
+    {
+     "boats": 1,
+     "count": 89,
+     "note": "Llegada a las 16:20 hora canaria; tres ocupantes necesitaron atención médica y uno fue trasladado al hospital de campaña de la UME",
+     "source": "RTVE",
+     "stats": {
+      "women": 8
+     },
+     "url": "https://www.rtve.es/noticias/20261130/llega-hierro-cayuco-80-personas-noviembre-record/17337910.shtml"
+    }
+   ],
+   "sm": true,
+   "time": "17:00",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-formentera-2",
+   "notes": "Patera con 20 personas de origen magrebí rescatada a unas dos millas al sur de Formentera (Guardia Civil: USECIC y puestos de Formentera y Sant Josep). No figura en el recuento de Europa Press de «118 en las últimas horas».",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 20,
+     "source": "Mallorcadiario.com (EFE)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 20,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.mallorcadiario.com/pateras-baleares-29-30-noviembre-2026"
+    },
+    {
+     "boats": 1,
+     "count": 20,
+     "source": "Periódico de Ibiza y Formentera",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 20,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    }
+   ],
+   "sm": null,
+   "time": "10:00",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-formentera-3",
+   "notes": "19 personas interceptadas en línea de costa en es Caló de Sant Agustí (Guardia Civil de Formentera, USECIC y Sección Fiscal y de Fronteras del puerto de Ibiza).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 19,
+     "source": "Periódico de Ibiza y Formentera",
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    },
+    {
+     "boats": 1,
+     "count": 19,
+     "source": "Teleprensa (Europa Press)",
+     "url": "https://www.teleprensa.com/nacional-3/nueva-patera-eleva-118-migrantes-interceptados-baleares-ultimas-horas/202612011042252572070.html"
+    }
+   ],
+   "sm": null,
+   "time": "16:30",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-formentera-4",
+   "notes": "26 personas de origen subsahariano interceptadas en línea de costa en es Caló de Formentera (Guardia Civil y USECIC). Hora según Europa Press.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 26,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 26,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/nueva-patera-eleva-118-migrantes-interceptados-baleares-ultimas-horas/202612011042252572070.html"
+    },
+    {
+     "boats": 1,
+     "count": 26,
+     "source": "Periódico de Ibiza y Formentera",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 26,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    }
+   ],
+   "sm": null,
+   "time": "20:15",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-11-30",
+   "id": "ev-20261130-formentera",
+   "notes": "Patera con 16 personas de origen magrebí rescatada a dos millas al sur de Formentera (Guardia Civil).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Diario Siglo XXI (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 16,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261130105929/llegan-73-migrantes-baleares-bordo-seis-pateras-ultimas-horas"
+    },
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Mallorcadiario.com (EFE)",
+     "url": "https://www.mallorcadiario.com/pateras-baleares-29-30-noviembre-2026"
+    },
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Periódico de Ibiza y Formentera",
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/01/2761437/intensifica-llegada-pateras-ibiza-formentera-130-migrantes-arriban-menos-horas.html"
+    },
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 16,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/nueva-patera-eleva-118-migrantes-interceptados-baleares-ultimas-horas/202612011042252572070.html"
+    }
+   ],
+   "sm": null,
+   "time": "01:45",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-12-01",
+   "id": "ev-20261201-cabrera",
+   "notes": "Jornada del martes en Cabrera (Delegación del Gobierno): 17 personas rescatadas a las 16:00 a 4 millas al sur y otras 17 a las 18:28 a 7 millas al sur (Guardia Civil y Salvamento Marítimo). Origen magrebí (EFE). Total 34 en 2 pateras.",
+   "reports": [
+    {
+     "boats": 2,
+     "count": 34,
+     "source": "Europa Press",
+     "url": "https://www.europapress.es/illes-balears/noticia-llegan-63-personas-migrantes-baleares-bordo-cuatro-pateras-dia-20261202113037.html"
+    },
+    {
+     "boats": 2,
+     "count": 34,
+     "source": "Última Hora (EFE)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 34,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.ultimahora.es/noticias/local/2026/12/02/2762175/interceptados-migrantes-bordo-cuatro-pateras-llegadas-formentera-cabrera.html"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "cabrera"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-12-01",
+   "id": "ev-20261201-el-hierro",
+   "notes": "Cayuco detectado por un eco del SIVE a unos 9 km (5 millas) al sur de La Restinga y acompañado por la Salvamar Navia; desembarco a la 01:42 del martes. Discrepancia en el perfil: Salvamento Marítimo (Europa Press, RTVC) habla de 117 hombres; RTVE cita 3 mujeres y 2 menores y dos personas trasladadas al hospital.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 117,
+     "source": "Diario de Avisos (Europa Press)",
+     "stats": {
+      "men": 117
+     },
+     "url": "https://diariodeavisos.elespanol.com/2026/12/el-hierro-llegada-cuatro-cayucos-328-migrantes/"
+    },
+    {
+     "boats": 1,
+     "count": 117,
+     "source": "laSexta (EFE)",
+     "url": "https://www.lasexta.com/noticias/sociedad/llegada-dos-cayucos-182-ocupantes-eleva-presion-migratoria-hierro_202612016b0e8cbbf6da642efeff3eee.html"
+    },
+    {
+     "boats": 1,
+     "count": 117,
+     "source": "RTVC",
+     "stats": {
+      "men": 117
+     },
+     "url": "https://rtvc.es/migracion-canarias-1-diciembre-2026/"
+    },
+    {
+     "boats": 1,
+     "count": 117,
+     "note": "RTVE lo sitúa «de madrugada»; dos personas trasladadas al hospital",
+     "source": "RTVE",
+     "stats": {
+      "minors": 2,
+      "women": 3
+     },
+     "url": "https://www.rtve.es/noticias/20261130/llega-hierro-cayuco-80-personas-noviembre-record/17337910.shtml"
+    }
+   ],
+   "sm": true,
+   "time": "01:42",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-12-01",
+   "id": "ev-20261201-formentera",
+   "notes": "Jornada del martes en Formentera (Delegación del Gobierno): 12 personas rescatadas a 4 millas al sureste (Guardia Civil y Salvamento Marítimo; 13:15 según Europa Press, 13:35 según EFE) y 17 localizadas a las 18:00 en la playa des Migjorn (Es Copinyar), llegadas en una patera. Origen magrebí (EFE). Total 29 en 2 pateras.",
+   "reports": [
+    {
+     "boats": 2,
+     "count": 29,
+     "source": "Europa Press",
+     "url": "https://www.europapress.es/illes-balears/noticia-llegan-63-personas-migrantes-baleares-bordo-cuatro-pateras-dia-20261202113037.html"
+    },
+    {
+     "boats": 2,
+     "count": 29,
+     "source": "Última Hora (EFE)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 29,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.ultimahora.es/noticias/local/2026/12/02/2762175/interceptados-migrantes-bordo-cuatro-pateras-llegadas-formentera-cabrera.html"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-12-01",
+   "id": "ev-20261201-tenerife",
+   "notes": "Cayuco detectado por el radar del SIVE a las 06:45 a 7,5 millas al sur de Punta Rasca; la Salvamar Alpheratz lo acompañó hasta el puerto de Los Cristianos (Arona). Desembarco a las 10:00.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 171,
+     "note": "Fuentes de Salvamento Marítimo",
+     "source": "Europa Press",
+     "stats": {
+      "men": 140,
+      "minors": 6,
+      "women": 25
+     },
+     "url": "https://www.europapress.es/islas-canarias/noticia-interceptan-cayuco-171-migrantes-aguas-tenerife-20261201132252.html"
+    },
+    {
+     "boats": 1,
+     "count": 171,
+     "source": "Libertad Digital (Europa Press)",
+     "stats": {
+      "men": 140,
+      "minors": 6,
+      "women": 25
+     },
+     "url": "https://www.libertaddigital.com/canarias/2026-12-01/llega-a-los-cristianos-un-cayuco-con-171-migrantes-entre-ellos-seis-menores-7500354/"
+    },
+    {
+     "boats": 1,
+     "count": 171,
+     "source": "RTVC",
+     "stats": {
+      "men": 140,
+      "minors": 6,
+      "women": 25
+     },
+     "url": "https://rtvc.es/migracion-canarias-1-diciembre-2026/"
+    }
+   ],
+   "sm": true,
+   "time": "10:00",
+   "zone": "tenerife"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-12-02",
+   "id": "ev-20261202-cabrera",
+   "notes": "29 personas de origen subsahariano rescatadas a seis millas al sur de Cabrera por la Guardia Civil y Salvamento Marítimo (Delegación del Gobierno).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 29,
+     "source": "Europa Press",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 29,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.europapress.es/illes-balears/noticia-llegan-63-personas-migrantes-baleares-bordo-cuatro-pateras-dia-20261202113037.html"
+    }
+   ],
+   "sm": true,
+   "time": "10:12",
+   "zone": "cabrera"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-02T22:10:00+01:00",
+   "date": "2026-12-02",
+   "id": "ev-20261202-el-hierro",
+   "notes": "Cayuco detectado por el SIVE; la patrullera Río Tajo de la Guardia Civil lo acompañó hasta la bocana y la Salvamar Diphda colaboró en el amarre y desembarco en La Restinga hacia las 11:45. Doce días de travesía desde playa Varela (Guinea-Bisáu). Una persona atendida por hipotermia leve; nadie trasladado al hospital.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 134,
+     "source": "ABC (EFE)",
+     "stats": {
+      "minors": 1,
+      "women": 4
+     },
+     "url": "https://www.abc.es/sociedad/desembarcan-hierro-134-personas-cayuco-partio-dias-20261202155139-nt.html"
+    },
+    {
+     "boats": 1,
+     "count": 134,
+     "source": "Atlántico Hoy (EFE)",
+     "stats": {
+      "minors": 1,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       },
+       {
+        "count": null,
+        "country": "Mauritania"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://www.atlanticohoy.com/sociedad/un-cayuco-con-134-migrantes-llega-a-el-hierro-tras-12-dias-de-travesia-desde-guinea-bisau_1570983_102.html"
+    },
+    {
+     "boats": 1,
+     "count": 134,
+     "note": "Llegada en torno a las 11:45; mayoría varones",
+     "source": "Gaceta del Meridiano",
+     "stats": {
+      "minors": 1,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       },
+       {
+        "count": null,
+        "country": "Mauritania"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://gacetadelmeridiano.com/salvamento-maritimo-rescata-un-cayuco-con-134-inmigrantes-a-bordo-en-aguas-proximas-a-el-hierro/"
+    },
+    {
+     "boats": 1,
+     "count": 134,
+     "note": "Fuentes de Salvamento Marítimo; todos en aparente buen estado de salud",
+     "source": "Europa Press",
+     "url": "https://www.europapress.es/islas-canarias/noticia-interceptan-cayuco-134-migrantes-aguas-hierro-20261202143702.html"
+    },
+    {
+     "boats": 1,
+     "count": 134,
+     "note": "Una persona atendida por hipotermia leve",
+     "source": "El Día (EFE)",
+     "stats": {
+      "minors": 1,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       },
+       {
+        "count": null,
+        "country": "Mauritania"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       }
+      ],
+      "women": 4
+     },
+     "url": "https://www.eldia.es/canarias/2026/12/02/desembarcan-hierro-134-personas-cayuco-137104256.html"
+    }
+   ],
+   "sm": true,
+   "time": "11:45",
+   "zone": "el-hierro"
   }
  ],
  "official": [
@@ -1252,6 +2081,78 @@
     "v": 44238
    },
    "url": "https://www.interior.gob.es/opencms/export/sites/default/.galleries/galeria-de-prensa/documentos-y-multimedia/balances-e-informes/2026/21_informe_quincenal_acumulado_01-01_al_15-11-2026.pdf"
+  },
+  {
+   "from": "2026-01-01",
+   "land": {
+    "prev": 3560,
+    "v": 4798
+   },
+   "maritime": {
+    "boats": 1227,
+    "prev": 30691,
+    "v": 44612
+   },
+   "provisional": true,
+   "rows": [
+    {
+     "group": "canarias",
+     "key": "canarias",
+     "label": "Canarias (marítima)",
+     "prev": 16807,
+     "v": 29081
+    },
+    {
+     "group": "ceuta",
+     "key": "ceuta_mar",
+     "label": "Ceuta (marítima)",
+     "prev": 4,
+     "v": 2
+    },
+    {
+     "group": "ceuta",
+     "key": "ceuta_tierra",
+     "label": "Ceuta (terrestre)",
+     "note": "Nota del informe: durante los días 30 y 31 de julio se estima que accedieron irregularmente a la ciudad autónoma, al menos, 88.146 personas, que ya han regresado a Marruecos.",
+     "prev": 3269,
+     "v": 4078
+    },
+    {
+     "group": "melilla",
+     "key": "melilla_mar",
+     "label": "Melilla (marítima)",
+     "prev": 25,
+     "v": 24
+    },
+    {
+     "group": "melilla",
+     "key": "melilla_tierra",
+     "label": "Melilla (terrestre)",
+     "prev": 291,
+     "v": 720
+    },
+    {
+     "group": "peninsula",
+     "key": "peninsula",
+     "label": "Península (marítima)",
+     "prev": 7167,
+     "v": 8102
+    },
+    {
+     "group": "peninsula",
+     "key": "baleares",
+     "label": "Baleares (marítima)",
+     "prev": 6688,
+     "v": 7403
+    }
+   ],
+   "source": "Ministerio del Interior · Informe quincenal de inmigración irregular",
+   "to": "2026-11-30",
+   "total": {
+    "prev": 34251,
+    "v": 49410
+   },
+   "url": "https://www.interior.gob.es/opencms/export/sites/default/.galleries/galeria-de-prensa/documentos-y-multimedia/balances-e-informes/2026/21_informe_quincenal_acumulado_01-01_al_30-11-2026.pdf"
   }
  ]
 }
