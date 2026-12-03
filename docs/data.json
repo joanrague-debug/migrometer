@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T22:18:33+01:00",
- "lastSweepDate": "2026-12-02",
+ "updatedAt": "2026-12-03T22:20:49+01:00",
+ "lastSweepDate": "2026-12-03",
  "events": [
   {
    "approx": true,
@@ -1721,6 +1721,21 @@
       ]
      },
      "url": "https://www.ultimahora.es/noticias/local/2026/12/02/2762175/interceptados-migrantes-bordo-cuatro-pateras-llegadas-formentera-cabrera.html"
+    },
+    {
+     "boats": 2,
+     "count": 29,
+     "note": "12 rescatadas a las 13:35 y 17 interceptadas a las 18:00 en la playa de Migjorn",
+     "source": "Diario de Ibiza",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 29,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariodeibiza.es/formentera/2026/12/03/formentera-suma-64-migrantes-llegados-137126117.html"
     }
    ],
    "sm": true,
@@ -1793,6 +1808,20 @@
       ]
      },
      "url": "https://www.europapress.es/illes-balears/noticia-llegan-63-personas-migrantes-baleares-bordo-cuatro-pateras-dia-20261202113037.html"
+    },
+    {
+     "boats": 1,
+     "count": 29,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 29,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/dos-nuevas-pateras-elevan-127-personas-migrantes-llegadas-baleares-ultimos-dos-dias/202612030717252573958.amp.html"
     }
    ],
    "sm": true,
@@ -1937,6 +1966,291 @@
    "sm": true,
    "time": "11:45",
    "zone": "el-hierro"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-03T22:20:07+01:00",
+   "date": "2026-12-02",
+   "id": "ev-20261202-formentera",
+   "notes": "16 personas interceptadas en la zona de Es Copinyar, al sur de Formentera, por la Guardia Civil del puesto de Formentera (Delegación del Gobierno): 14 de origen subsahariano y 2 de origen magrebí.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Periódico de Ibiza y Formentera",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 14,
+        "country": "África subsahariana (sin precisar)"
+       },
+       {
+        "count": 2,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/03/2762831/dos-nuevas-pateras-dejan-migrantes-rescatados-formentera-pocas-horas.html"
+    },
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 14,
+        "country": "África subsahariana (sin precisar)"
+       },
+       {
+        "count": 2,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/dos-nuevas-pateras-elevan-127-personas-migrantes-llegadas-baleares-ultimos-dos-dias/202612030717252573958.amp.html"
+    },
+    {
+     "boats": 1,
+     "count": 16,
+     "source": "Diario de Ibiza",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 14,
+        "country": "África subsahariana (sin precisar)"
+       },
+       {
+        "count": 2,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariodeibiza.es/formentera/2026/12/03/formentera-suma-64-migrantes-llegados-137126117.html"
+    }
+   ],
+   "sm": null,
+   "time": "21:45",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-03T22:20:07+01:00",
+   "date": "2026-12-03",
+   "id": "ev-20261203-el-hierro-2",
+   "notes": "Segundo cayuco del jueves, trasladado por la Salvamar Navia a La Restinga por la noche (hacia las 19:00 según Gaceta del Meridiano; sobre las 20:00 según RTVC). Seis días de travesía desde Tanji (Gambia); ocupantes de Gambia, Senegal, Guinea Conakry y Guinea-Bisáu. Nadie trasladado al hospital. PENDIENTE DE CONFIRMAR: solo Gaceta del Meridiano da cifra exacta (115); RTVE habla de «unos 70» (aproximada, no contabilizada) y RTVC dice que no se conoce el número exacto porque el cayuco tenía doble fondo.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 115,
+     "note": "Origen subsahariano, mayoría varones; travesía de 6 días desde Tanji (Gambia)",
+     "source": "Gaceta del Meridiano",
+     "stats": {
+      "minors": 2,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       }
+      ],
+      "women": 12
+     },
+     "url": "https://gacetadelmeridiano.com/salvamento-maritimo-rescata-un-cayuco-con-115-inmigrantes-a-bordo-en-aguas-proximas-a-el-hierro/"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-03T22:20:07+01:00",
+   "date": "2026-12-03",
+   "id": "ev-20261203-el-hierro",
+   "notes": "Cayuco acompañado por la Salvamar Acrux hasta La Restinga hacia las 15:00 (EFE, Atlántico Hoy, Gaceta del Meridiano; RTVC lo sitúa «a primera hora»). Siete días de travesía desde Tanji (Gambia); ocupantes de Senegal, Gambia, Mali, Guinea Conakry y Guinea-Bisáu. Tres personas atendidas en el muelle por dolencias leves (una con hipotermia leve); nadie trasladado al hospital. Ninguna de las 18 mujeres está embarazada. Por la tarde-noche llegó un segundo cayuco (ver ev-20261203-el-hierro-2).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 169,
+     "note": "10 niñas; tres personas atendidas por dolencias leves",
+     "source": "Atlántico Hoy",
+     "stats": {
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       }
+      ],
+      "pregnant": 0,
+      "women": 18
+     },
+     "url": "https://www.atlanticohoy.com/islas-verdes/el-hierro-recibe-un-nuevo-cayuco-con-169-migrantes-entre-ellos-10-ninas_1571070_102.html"
+    },
+    {
+     "boats": 1,
+     "count": 169,
+     "note": "10 niñas",
+     "source": "elDiario.es (EFE)",
+     "stats": {
+      "men": 141,
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       }
+      ],
+      "pregnant": 0,
+      "women": 18
+     },
+     "url": "https://www.eldiario.es/canariasahora/migraciones/llega-el-hierro-cayuco-personas-migrantes_1_13715681.html"
+    },
+    {
+     "boats": 1,
+     "count": 169,
+     "note": "Origen subsahariano, mayoría varones",
+     "source": "Gaceta del Meridiano",
+     "stats": {
+      "minors": 10,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Mali"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       }
+      ],
+      "women": 18
+     },
+     "url": "https://gacetadelmeridiano.com/salvamento-maritimo-rescata-un-cayuco-con-169-inmigrantes-a-bordo-en-aguas-proximas-a-el-hierro/"
+    },
+    {
+     "boats": 1,
+     "count": 169,
+     "source": "RTVC",
+     "stats": {
+      "minors": 10,
+      "women": 18
+     },
+     "url": "https://rtvc.es/llegan-200-personas-restinga-bordo-dos-cayucos-3-diciembre-2026/"
+    }
+   ],
+   "sm": true,
+   "time": "15:00",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-03T22:20:07+01:00",
+   "date": "2026-12-03",
+   "id": "ev-20261203-formentera",
+   "notes": "19 personas de origen magrebí rescatadas a unas 19 millas al sur de Formentera por la Guardia Civil (puesto principal de Sant Josep) y Salvamento Marítimo (Delegación del Gobierno). Con ella, Formentera suma 64 personas en los tres primeros días de diciembre y Baleares 127 en dos días (Europa Press).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 19,
+     "source": "Periódico de Ibiza y Formentera",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 19,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/03/2762831/dos-nuevas-pateras-dejan-migrantes-rescatados-formentera-pocas-horas.html"
+    },
+    {
+     "boats": 1,
+     "count": 19,
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 19,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/dos-nuevas-pateras-elevan-127-personas-migrantes-llegadas-baleares-ultimos-dos-dias/202612030717252573958.amp.html"
+    },
+    {
+     "boats": 1,
+     "count": 19,
+     "source": "Diario de Ibiza",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 19,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.diariodeibiza.es/formentera/2026/12/03/formentera-suma-64-migrantes-llegados-137126117.html"
+    }
+   ],
+   "sm": true,
+   "time": "01:45",
+   "zone": "formentera"
   }
  ],
  "official": [
