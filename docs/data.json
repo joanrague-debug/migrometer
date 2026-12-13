@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T23:26:59+01:00",
- "lastSweepDate": "2026-12-12",
+ "updatedAt": "2026-12-13T23:30:00+01:00",
+ "lastSweepDate": "2026-12-13",
  "events": [
   {
    "approx": true,
@@ -4751,6 +4751,57 @@
    "sm": null,
    "time": "14:55",
    "zone": "formentera"
+  },
+  {
+   "boatType": "neumática",
+   "createdAt": "2026-12-13T13:25:00+01:00",
+   "date": "2026-12-13",
+   "id": "ev-20261213-lanzarote",
+   "notes": "Salvamento Marítimo recibe el aviso a las 07:00 (hora canaria) de una neumática a unas 66 millas de Arrecife; la Guardamar Polimnia rescata hacia las 11:00 a las personas a bordo, en aparente buen estado de salud, y las traslada al muelle de Puerto Naos (Arrecife). Discrepancia: Salvamento/EFE/Europa Press y el Consorcio de Lanzarote dan 73 personas; Lancelot Digital actualizó su noticia a 80 (dato de CECOES 112). Según Lancelot Digital, tercera embarcación en Lanzarote en diciembre.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 73,
+     "source": "RTVC (Europa Press)",
+     "url": "https://rtvc.es/rescatadas-73-personas-migrantes-en-una-neumatica-en-lanzarote-13-diciembre-2026/"
+    },
+    {
+     "boats": 1,
+     "count": 73,
+     "source": "La Provincia (EFE)",
+     "url": "https://www.laprovincia.es/canarias/2026/12/13/rescatados-73-inmigrantes-embarcacion-neumatica-aguas-proximas-lanzarote-137440172.html"
+    },
+    {
+     "boats": 1,
+     "count": 80,
+     "note": "Noticia actualizada («Llega una nueva patera con 80 migrantes»): 80 migrantes de origen marroquí, 12 mujeres y 8 menores, según la última información del CECOES 112",
+     "source": "Lancelot Digital",
+     "stats": {
+      "minors": 8,
+      "nationalities": [
+       {
+        "count": 80,
+        "country": "Marruecos"
+       }
+      ],
+      "women": 12
+     },
+     "url": "https://www.lancelotdigital.com/lanzarote/una-nueva-patera-con-73-migrantes-rumbo-a-lanzarote"
+    },
+    {
+     "boats": 1,
+     "count": 73,
+     "note": "Dato del Consorcio de Seguridad y Emergencias de Lanzarote; procedencia «probablemente» Marruecos (sin confirmar)",
+     "source": "Crónicas de Lanzarote",
+     "stats": {
+      "women": 12
+     },
+     "url": "https://www.cronicasdelanzarote.es/informacion/sucesos/salvamento-sale-rescate-embarcacion-cerca-cien-inmigrantes-irregulares-traerlos-puerto-naos/20261213113401368743.html"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "lanzarote"
   }
  ],
  "official": [
