@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13T23:30:00+01:00",
- "lastSweepDate": "2026-12-13",
+ "updatedAt": "2026-12-15T22:28:00+01:00",
+ "lastSweepDate": "2026-12-15",
  "events": [
   {
    "approx": true,
@@ -4757,7 +4757,7 @@
    "createdAt": "2026-12-13T13:25:00+01:00",
    "date": "2026-12-13",
    "id": "ev-20261213-lanzarote",
-   "notes": "Salvamento Marítimo recibe el aviso a las 07:00 (hora canaria) de una neumática a unas 66 millas de Arrecife; la Guardamar Polimnia rescata hacia las 11:00 a las personas a bordo, en aparente buen estado de salud, y las traslada al muelle de Puerto Naos (Arrecife). Discrepancia: Salvamento/EFE/Europa Press y el Consorcio de Lanzarote dan 73 personas; Lancelot Digital actualizó su noticia a 80 (dato de CECOES 112). Según Lancelot Digital, tercera embarcación en Lanzarote en diciembre.",
+   "notes": "Salvamento Marítimo recibe el aviso a las 07:00 (hora canaria) de una neumática a unas 66 millas de Arrecife; la Guardamar Polimnia rescata hacia las 11:00 a las personas a bordo, en aparente buen estado de salud, y las traslada al muelle de Puerto Naos (Arrecife). Discrepancia: Salvamento/EFE/Europa Press y el Consorcio de Lanzarote dan 73 personas; Lancelot Digital actualizó su noticia a 80 (dato de CECOES 112). Según Lancelot Digital, tercera embarcación en Lanzarote en diciembre. EFE actualizó su teletipo a 80 (Diario de Lanzarote, 16:55): 68 hombres, 8 de ellos menores no acompañados, y 12 mujeres.",
    "reports": [
     {
      "boats": 1,
@@ -4797,6 +4797,284 @@
       "women": 12
      },
      "url": "https://www.cronicasdelanzarote.es/informacion/sucesos/salvamento-sale-rescate-embarcacion-cerca-cien-inmigrantes-irregulares-traerlos-puerto-naos/20261213113401368743.html"
+    },
+    {
+     "boats": 1,
+     "count": 73,
+     "source": "RTVE",
+     "url": "https://www.rtve.es/noticias/20261213/rescatados-73-migrantes-embarcacion-neumatica-aguas-proximas-a-lanzarote/17355516.shtml"
+    },
+    {
+     "boats": 1,
+     "count": 73,
+     "source": "Antena 3 Noticias",
+     "url": "https://www.antena3.com/noticias/sociedad/salvamento-maritimo-rescata-neumatica-73-inmigrantes-cerca-lanzarote-ocho-dias-llegadas-canarias_202612136b1e8ce69b69b52b4e3f7c33.html"
+    },
+    {
+     "boats": 1,
+     "count": 80,
+     "note": "Teletipo de EFE actualizado: 68 hombres (8 de ellos menores no acompañados) y 12 mujeres, según el balance de los servicios de emergencias",
+     "source": "Diario de Lanzarote (EFE)",
+     "stats": {
+      "minors": 8,
+      "women": 12
+     },
+     "url": "https://diariodelanzarote.com/noticia/rescatados-80-inmigrantes-en-una-embarcaci%C3%B3n-neum%C3%A1tica-en-aguas-pr%C3%B3ximas-lanzarote"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "lanzarote"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-15T18:20:00+01:00",
+   "date": "2026-12-14",
+   "id": "ev-20261214-almeria",
+   "notes": "Un helicóptero de la Guardia Civil avista hacia las 11:20 una embarcación precaria a la deriva y sin combustible a unas 14 millas al sureste de Garrucha; la Salvamar Spica rescata a sus 11 ocupantes, todos varones de origen subsahariano (3 de ellos menores), y los traslada al puerto de Garrucha (llegada sobre las 13:20).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 11,
+     "note": "Los 11 ocupantes son varones; 3 de ellos menores",
+     "source": "Infobae (EFE)",
+     "stats": {
+      "minors": 3,
+      "nationalities": [
+       {
+        "count": 11,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.infobae.com/espana/agencias/2026/12/14/rescatan-a-once-migrantes-tres-de-ellos-menores-a-la-deriva-frente-a-garrucha-almeria/"
+    },
+    {
+     "boats": 1,
+     "count": 11,
+     "note": "Once varones, entre ellos tres menores",
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "minors": 3,
+      "nationalities": [
+       {
+        "count": 11,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/rescatados-once-varones-entre-ellos-tres-menores-patera-frente-costas-garrucha-almeria/202612141657242581210.html"
+    }
+   ],
+   "sm": true,
+   "time": "13:20",
+   "zone": "almeria"
+  },
+  {
+   "boatType": "cayuco",
+   "createdAt": "2026-12-15T18:20:00+01:00",
+   "date": "2026-12-14",
+   "id": "ev-20261214-el-hierro",
+   "notes": "El radar del SIVE detecta el cayuco a unos 16-18 km al sur de La Restinga; la Salvamar Diphda lo acompaña hasta el muelle de La Restinga a última hora del lunes. Salió cinco días antes desde Saint-Louis (Senegal). Primera llegada a El Hierro desde el 5 de diciembre. Discrepancia solo en el perfil: EFE da 70 hombres adultos y 4 menores; Europa Press, 71 varones y 3 menores. Un hombre atendido por deshidratación e hipoglucemia leve.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 74,
+     "note": "Salida de Saint-Louis (Senegal); un hombre con deshidratación e hipoglucemia leve",
+     "source": "RTVC (EFE)",
+     "stats": {
+      "men": 70,
+      "minors": 4,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       }
+      ]
+     },
+     "url": "https://rtvc.es/llegada-de-migrantes-en-cayucos-a-canarias-15-diciembre-2026/"
+    },
+    {
+     "boats": 1,
+     "count": 74,
+     "source": "Canarias7 (EFE)",
+     "stats": {
+      "men": 70,
+      "minors": 4,
+      "nationalities": [
+       {
+        "count": null,
+        "country": "Senegal"
+       },
+       {
+        "count": null,
+        "country": "Gambia"
+       },
+       {
+        "count": null,
+        "country": "Guinea"
+       },
+       {
+        "count": null,
+        "country": "Guinea-Bisáu"
+       }
+      ]
+     },
+     "url": "https://www.canarias7.es/politica/cayuco-migrantes-llega-hierro-tras-nueve-dias-20261215104729-nt.html"
+    },
+    {
+     "boats": 1,
+     "count": 74,
+     "note": "74 personas subsaharianas: 71 varones y 3 menores",
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "men": 71,
+      "minors": 3,
+      "nationalities": [
+       {
+        "count": 74,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.teleprensa.com/nacional-3/rescatan-dos-pateras-129-migrantes-aguas-proximas-canarias/202612150852222581447.html"
+    }
+   ],
+   "sm": true,
+   "time": "",
+   "zone": "el-hierro"
+  },
+  {
+   "boatType": "patera",
+   "createdAt": "2026-12-15T18:20:00+01:00",
+   "date": "2026-12-14",
+   "id": "ev-20261214-formentera",
+   "notes": "La Guardia Civil (puesto de Formentera y USECIC) localiza hacia las 23:30 del lunes en la playa de Es Cupinar (Es Copinar), poco después de desembarcar, a 23 personas de origen magrebí llegadas en patera. Según el recuento de EFE, 438 embarcaciones y 7.895 personas llegadas a Baleares en 2026.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 23,
+     "source": "La Voz de Ibiza",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 23,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://lavozdeibiza.com/actualidad/interceptadas-23-personas-tras-llegar-en-patera-a-formentera/"
+    },
+    {
+     "boats": 1,
+     "count": 23,
+     "source": "Infobae (EFE)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": 23,
+        "country": "Magreb (sin precisar)"
+       }
+      ]
+     },
+     "url": "https://www.infobae.com/espana/agencias/2026/12/15/llegan-23-personas-en-una-patera-a-una-playa-en-formentera/"
+    }
+   ],
+   "sm": null,
+   "time": "23:30",
+   "zone": "formentera"
+  },
+  {
+   "boatType": "neumática",
+   "createdAt": "2026-12-15T18:20:00+01:00",
+   "date": "2026-12-14",
+   "id": "ev-20261214-gran-canaria",
+   "notes": "Neumática salida de la costa del Sáhara entre Bojador y Dajla. Búsqueda coordinada por Salvamento Marítimo (Guardamar Urania, Helimer 201 y varios buques); un mercante la localiza a las 09:40 al sur de Gran Canaria y la Urania rescata a 45 personas, entre ellas 7 mujeres, de origen subsahariano y magrebí. Desembarco previsto en Arguineguín sobre las 22:30 (hora prevista, no confirmada).",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 45,
+     "source": "Canarias7 (EFE)",
+     "stats": {
+      "nationalities": [
+       {
+        "count": null,
+        "country": "África subsahariana (sin precisar)"
+       },
+       {
+        "count": null,
+        "country": "Magreb (sin precisar)"
+       }
+      ],
+      "women": 7
+     },
+     "url": "https://www.canarias7.es/politica/rescatan-105-migrantes-dos-embarcaciones-costas-lanzarote-20261214185919-nt.html"
+    },
+    {
+     "boats": 1,
+     "count": 45,
+     "source": "RTVC (EFE)",
+     "stats": {
+      "women": 7
+     },
+     "url": "https://rtvc.es/llegada-de-migrantes-en-cayucos-a-canarias-15-diciembre-2026/"
+    }
+   ],
+   "sm": true,
+   "time": "22:30",
+   "zone": "gran-canaria"
+  },
+  {
+   "boatType": "neumática",
+   "createdAt": "2026-12-15T18:20:00+01:00",
+   "date": "2026-12-14",
+   "id": "ev-20261214-lanzarote",
+   "notes": "Aviso a las 14:00 de una embarcación con unas 60 personas al noreste de Arrecife (47 millas según CECOES; 92 km según EFE); un mercante la avista a la deriva y la Salvamar Al Nair llega a las 17:55 y rescata a sus ocupantes; traslado al muelle de Arrecife (llegada prevista hacia las 22:00). La cifra inicial («más de 60» / «alrededor de 60») quedó en 55 en el balance final.",
+   "reports": [
+    {
+     "boats": 1,
+     "count": 55,
+     "note": "Balance final del CCRC; el aviso inicial hablaba de unas 60 personas",
+     "source": "Biosfera Digital",
+     "url": "https://www.biosferadigital.com/sociedad/salvamento-maritimo-activa-rescate-neumatica-noreste-lanzarote/20261214193120167104.html"
+    },
+    {
+     "boats": 1,
+     "count": 55,
+     "note": "55 personas subsaharianas: 50 hombres y 5 mujeres",
+     "source": "Teleprensa (Europa Press)",
+     "stats": {
+      "men": 50,
+      "nationalities": [
+       {
+        "count": 55,
+        "country": "África subsahariana (sin precisar)"
+       }
+      ],
+      "women": 5
+     },
+     "url": "https://www.teleprensa.com/nacional-3/rescatan-dos-pateras-129-migrantes-aguas-proximas-canarias/202612150852222581447.html"
+    },
+    {
+     "boats": 1,
+     "count": 55,
+     "source": "RTVC (EFE)",
+     "stats": {
+      "women": 5
+     },
+     "url": "https://rtvc.es/llegada-de-migrantes-en-cayucos-a-canarias-15-diciembre-2026/"
     }
    ],
    "sm": true,
