@@ -1,0 +1,47 @@
+# Migrometer ES · barrido diario automático (no necesita ningún ordenador encendido)
+# Cada noche busca las llegadas en la prensa con la API de Claude, actualiza docs/data.json
+# y publica migrometer.es. También se puede lanzar a mano: pestaña Actions → «Barrido diario» → Run workflow.
+name: Barrido diario
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 22:17 en invierno / 23:17 en verano (hora de Madrid)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: barrido
+  cancel-in-progress: false
+
+jobs:
+  barrido:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Barrido de prensa y actualización de datos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL: ${{ vars.MIGRO_MODEL }}
+        run: python3 tools/barrido_api.py
+
+      - name: Publicar en migrometer.es
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "migrometer-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Datos actualizados $(TZ=Europe/Madrid date +%d/%m/%Y)"
+          git pull --rebase --autostash
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || echo "Pages se publicará con el push"
